@@ -77,14 +77,21 @@ This item is found by killing squid. The drops are affected by looting.
 ## Miscellaneous
 * Peppercorn
 
+This item drops from Peppercorn Leaves (find more details in [Trees](https://github.com/CanINotUseTruth/Foodables/wiki/Trees))
+
 ![Peppercorn](https://i.imgur.com/M4Wkcc6.png)
 * Dried Peppercorn
+
+This item can be obtained by using a Peppercorn on a drying rack. 
+Drying Time: 6000 ticks
 
 ![Dried Peppercorn](https://i.imgur.com/QbVjGaI.png)
 * Ground Pepper
 
 ![Ground Pepper](https://i.imgur.com/KMlzeKW.png)
 * Salt
+
+This item can be obtained by mining Salt Ore (find more details in [Ores](https://github.com/CanINotUseTruth/Foodables/wiki/Ores))
 
 ![Salt](https://i.imgur.com/IbpPF8M.png)
 * Ground Salt
