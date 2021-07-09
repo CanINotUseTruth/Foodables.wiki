@@ -7,20 +7,52 @@
 ![Uncooked Fries](https://i.imgur.com/fDUX9lv.png)
 ## Meats
 * Squid
+
+This item is found by killing squid. The drops are affected by looting.
+
+![Squid](https://i.imgur.com/WhPPtPi.png)
 * Battered Squid
+
+![Battered Squid](https://i.imgur.com/GLjlLVH.png)
 * Raw Nuggets
+
+![Raw Nuggets](https://i.imgur.com/KRaUAPW.png)
 * Battered Nuggets
+
+![Battered Nuggets](https://i.imgur.com/zwfNo8v.png)
 * Raw Bacon
+
+![Raw Bacon](https://i.imgur.com/CPp4QHY.png)
 * Salted Bacon Strip
+
+![Salted Bacon Strip](https://i.imgur.com/j2KJyB8.png)
 * Chicken Strips
-* Salted Chicken Strips
+
+![Chicken Strips](https://i.imgur.com/nJc7bhX.png)
+* Salted Chicken Strip
+
+![Salted Chicken Strip](https://i.imgur.com/Gi58scU.png)
 * Beef Strips
-* Salted Beef Strips
+
+![Beef Strips](https://i.imgur.com/8hbkckY.png)
+* Salted Beef Strip
+
+![Salted Beef Strip](https://i.imgur.com/RCB2C3p.png)
 * Lamb Strips
-* Salted Lamb Strips
+
+![Lamb Strips](https://i.imgur.com/wCH0WRN.png)
+* Salted Lamb Strip
+
+![Salted Lamb Strip](https://i.imgur.com/oJnOz3l.png)
 * Rabbit Strips
-* Salted Rabbit Strips
+
+![Rabbit Strips](https://i.imgur.com/V5effoJ.png)
+* Salted Rabbit Strip
+
+![Salted Rabbit Strip](https://i.imgur.com/Gi58scU.png)
 * Salted Zombie Flesh
+
+![Salted Zombie Flesh](https://i.imgur.com/Wxv0AGt.png)
 ## Oils
 * Sunflower Oil
 ## Sauces
