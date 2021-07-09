@@ -3,7 +3,7 @@ Foodables is a Vanilla Plus-style food mod that shakes up the vanilla food and a
 
 This mod is sometimes developed on stream so if you want to be part of the action there and see the process check the social links below!
 
-This Wiki is currently up to date with **Foodables V 1.0.7**!
+This Wiki is currently up to date with **Foodables V 1.0.6**!
 
 ## Recommendations
 * This mod should be played with **REI** as it will help you understand the recipes in-game rather than checking the wiki constantly. Though I will do my best to keep this Wiki up to date with each release of the mod.
