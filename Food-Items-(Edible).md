@@ -7,17 +7,27 @@
 ## Veggies
 * Lettuce
 
+This item can be obtained from Lettuce Crops (find more details in [Crops](https://github.com/CanINotUseTruth/Foodables/wiki/Crops))
+
 ![Lettuce](https://i.imgur.com/OlNQhTi.png)
 * Tomato
+
+This item can be obtained from Tomato Crops (find more details in [Crops](https://github.com/CanINotUseTruth/Foodables/wiki/Crops))
 
 ![Tomato](https://i.imgur.com/8edXF2D.png)
 * Garlic
 
+This item can be obtained from Garlic Crops (find more details in [Crops](https://github.com/CanINotUseTruth/Foodables/wiki/Crops))
+
 ![Garlic](https://i.imgur.com/v9gwZYj.png)
 * Brown Onion
 
+This item can be obtained from Brown Onion Crops (find more details in [Crops](https://github.com/CanINotUseTruth/Foodables/wiki/Crops))
+
 ![Brown Onion](https://i.imgur.com/VaW4svj.png)
 * Red Onion
+
+This item can be obtained from Red Onion Crops (find more details in [Crops](https://github.com/CanINotUseTruth/Foodables/wiki/Crops))
 
 ![Red Onion](https://i.imgur.com/KeOdDTj.png)
 * Sliced Brown Onion
