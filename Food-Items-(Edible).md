@@ -1,8 +1,12 @@
 # Navigation
 [Veggies](#veggies)
+
 [Fruit](#fruit)
+
 [Meats](#meats)
+
 [Juices](#juices)
+
 [Sandwich Items](#sandwich-items)
 ## Veggies
 * Lettuce
@@ -42,8 +46,12 @@ This item can be obtained from Red Onion Crops (find more details in [Crops](htt
 ## Fruit
 * Lemon
 
+This item drops from Lemon Leaves (find more details in [Trees](https://github.com/CanINotUseTruth/Foodables/wiki/Trees))
+
 ![Lemon](https://i.imgur.com/kxQqDSK.png)
 * Lime
+
+This item drops from Lime Leaves (find more details in [Trees](https://github.com/CanINotUseTruth/Foodables/wiki/Trees))
 
 ![Lime](https://i.imgur.com/LYBsMqr.png)
 ## Meats
