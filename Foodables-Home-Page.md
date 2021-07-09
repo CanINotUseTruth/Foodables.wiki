@@ -1,2 +1,2 @@
 # Foodables Wiki
-## Home Page
+## Navigation
