@@ -1,3 +1,13 @@
+# Navigation
+[Veggies](#veggies)
+
+[Meats](#meats)
+
+[Oils](#oils)
+
+[Sauces](#sauces)
+
+[Miscellaneous](#miscellaneous)
 ## Veggies
 * Battered Onions
 
@@ -66,8 +76,20 @@ This item is found by killing squid. The drops are affected by looting.
 ![Aioli](https://i.imgur.com/2ff22og.png)
 ## Miscellaneous
 * Peppercorn
+
+![Peppercorn](https://i.imgur.com/M4Wkcc6.png)
 * Dried Peppercorn
+
+![Dried Peppercorn](https://i.imgur.com/QbVjGaI.png)
 * Ground Pepper
+
+![Ground Pepper](https://i.imgur.com/KMlzeKW.png)
 * Salt
+
+![Salt](https://i.imgur.com/IbpPF8M.png)
 * Ground Salt
+
+![Ground Salt](https://i.imgur.com/AblKrEi.png)
 * Wheat Flour
+
+![Wheat Flour](https://i.imgur.com/nXpoUyk.png)
