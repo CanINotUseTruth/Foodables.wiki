@@ -58,20 +58,32 @@ This item can be obtained from Red Onion Crops (find more details in [Crops](htt
 ![Crispy Bacon](https://i.imgur.com/uHUJuYj.png)
 * Bacon Jerky
 
+This item can be obtained by using a Salted Bacon Strip on a drying rack. Drying Time: 6000 ticks
+
 ![Bacon Jerky](https://i.imgur.com/EkoyPyO.png)
 * Chicken Jerky
+
+This item can be obtained by using a Salted Chicken Strip on a drying rack. Drying Time: 6000 ticks
 
 ![Chicken Jerky](https://i.imgur.com/twODJu2.png)
 * Beef Jerky
 
+This item can be obtained by using a Salted Beef Strip on a drying rack. Drying Time: 6000 ticks
+
 ![Beef Jerky](https://i.imgur.com/GtFCawB.png)
 * Lamb Jerky
+
+This item can be obtained by using a Salted Lamb Strip on a drying rack. Drying Time: 6000 ticks
 
 ![Lamb Jerky](https://i.imgur.com/G4hKqkK.png)
 * Rabbit Jerky
 
+This item can be obtained by using a Salted Rabbit Strip on a drying rack. Drying Time: 6000 ticks
+
 ![Rabbit Jerky](https://i.imgur.com/4v6PRE0.png)
 * Zombie Jerky
+
+This item can be obtained by using Salted Zombie Flesh on a drying rack. Drying Time: 3000 ticks
 
 ![Zombie Jerky](https://i.imgur.com/A9M8CGr.png)
 ## Juices
