@@ -55,9 +55,15 @@ This item is found by killing squid. The drops are affected by looting.
 ![Salted Zombie Flesh](https://i.imgur.com/Wxv0AGt.png)
 ## Oils
 * Sunflower Oil
+
+![Sunflower Oil](https://i.imgur.com/tz62gnk.png)
 ## Sauces
 * Mayonnaise
+
+![Mayonnaise](https://i.imgur.com/gLDHSMq.png)
 * Aioli
+
+![Aioli](https://i.imgur.com/2ff22og.png)
 ## Miscellaneous
 * Peppercorn
 * Dried Peppercorn
