@@ -7,6 +7,8 @@ The Peppercorn Tree spawns rarely in the Plains biome the Peppercorn Leaves that
 ![Pepper Leaves](https://i.imgur.com/c4oCVrj.png)
 * Sapling
 
+![Peppercorn Sapling](https://i.imgur.com/J0ShssG.png)
+
 ## Lemon Trees
 The Lemon Tree spawns rarely in the Plains biome the Lemon Leaves that spawn on the tree drop Lemons.
 * Leaves
@@ -15,6 +17,8 @@ The Lemon Tree spawns rarely in the Plains biome the Lemon Leaves that spawn on 
 ![Citrus Leaves](https://i.imgur.com/nVlHvrL.png)
 * Sapling
 
+![Lemon Sapling](https://i.imgur.com/XPlEnbz.png)
+
 ## Lime Trees
 The Lime Tree spawns rarely in the Plains biome the Lime Leaves that spawn on the tree drop Limes.
 * Leaves
@@ -22,5 +26,7 @@ The Lime Tree spawns rarely in the Plains biome the Lime Leaves that spawn on th
 ![Lime Leaves](https://i.imgur.com/KOB607g.png)
 ![Citrus Leaves](https://i.imgur.com/nVlHvrL.png)
 * Sapling
+
+![Lime Sapling](https://i.imgur.com/MfHF4Ol.png)
 
 # Forest
