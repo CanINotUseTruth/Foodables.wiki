@@ -44,4 +44,9 @@ The Lime Tree spawns rarely in the Plains biome the Lime Leaves that spawn on th
 
 ![Lime Sapling](https://i.imgur.com/MfHF4Ol.png)
 
-# Forest
+# Forests
+## Orange Trees
+## Apple Trees
+# Jungles
+## Banana Trees
+## Mango Trees
