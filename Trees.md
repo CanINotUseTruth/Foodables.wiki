@@ -1,3 +1,16 @@
+# Trees
+The mod currently adds 7 types of trees.
+* [Peppercorn](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#peppercorn-trees)
+* [Lemon](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#lemon-trees
+* Lime
+* Orange
+* Apple
+* Banana
+* Mango
+
+## Spawn Groups
+* [Plains](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#plains)
+
 # Plains
 ## Peppercorn Trees
 The Peppercorn Tree spawns rarely in the Plains biome the Peppercorn Leaves that spawn on the tree drop Peppercorns.
