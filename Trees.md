@@ -9,9 +9,19 @@ The mod currently adds 7 types of trees. All trees can be crafted with 3 of thei
 * [Mango](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#mango-trees)
 
 ## Spawn Groups
-* [Plains](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#plains)
-* [Forests](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#forests)
-* [Jungles](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#jungles)
+### [Plains](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#plains)
+* Plains
+* Sunflower Plains
+### [Forests](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#forests)
+* Forest
+* Flower Forest
+* Wooded Hills
+### [Jungles](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#jungles)
+* Jungle
+* Jungle Edge
+* Jungle Hills
+* Modified Jungle
+* Modified Jungle Edge
 
 # Plains
 ## Peppercorn Trees
