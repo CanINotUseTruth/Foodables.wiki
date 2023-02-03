@@ -45,6 +45,10 @@ This item can be obtained from Red Onion Crops (find more details in [Crops](htt
 * Caramelized Onions
 
 ![Caramelized Onions](https://i.imgur.com/bEC4wXt.png)
+
+* Baked Veggies
+
+"Coming soon"
 ## Fruit
 * Lemon
 
@@ -56,6 +60,9 @@ This item drops from Lemon Leaves (find more details in [Trees](https://github.c
 This item drops from Lime Leaves (find more details in [Trees](https://github.com/CanINotUseTruth/Foodables/wiki/Trees))
 
 ![Lime](https://i.imgur.com/LYBsMqr.png)
+* Baked Apple
+
+"Coming soon"
 ## Meats
 * Salt and Pepper Squid
 
