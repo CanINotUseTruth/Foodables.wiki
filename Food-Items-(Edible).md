@@ -116,3 +116,6 @@ This item can be obtained by using Salted Zombie Flesh on a drying rack. Drying 
 * Steak Sandwich
 
 ![Steak Sandwich](https://i.imgur.com/ZZbTsjw.png)
+
+## Cakes
+"Coming soon"
