@@ -1,4 +1,5 @@
 The mod currently adds 7 types of trees. All trees can be crafted with 3 of their fruits and a sapling of their respective biome (e.g. jungle or oak) or found in the biomes listed below in the overworld.
+# Navigation
 * [Peppercorn](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#peppercorn-trees)
 * [Lemon](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#lemon-trees)
 * [Lime](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#lime-trees)
