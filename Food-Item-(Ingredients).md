@@ -109,3 +109,6 @@ This item can be obtained by mining Salt Ore (find more details in [Ores](https:
 * Wheat Flour
 
 ![Wheat Flour](https://i.imgur.com/nXpoUyk.png)
+* Dough
+
+"Coming soon"
