@@ -25,3 +25,6 @@ The Drying Rack is a crafting block with no GUI. It is interacted with by right-
 * Warped
 
 ![Warped Drying Rack](https://i.imgur.com/dK8FyWe.png)
+* Mangrove
+
+"Recipe similar but with Mangrove planks."
