@@ -8,6 +8,8 @@
 [Juices](#juices)
 
 [Sandwich Items](#sandwich-items)
+
+[Cakes](#cakes)
 ## Veggies
 * Lettuce
 
