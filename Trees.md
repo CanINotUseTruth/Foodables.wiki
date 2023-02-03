@@ -8,24 +8,26 @@ The mod currently adds 7 types of trees. All trees can be crafted with 3 of thei
 * [Banana](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#banana-trees)
 * [Mango](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#mango-trees)
 
-## Spawn Groups
+## Biome Collections
 ### [Plains](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#plains)
 * Plains
 * Sunflower Plains
 ### [Forests](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#forests)
 * Forest
 * Flower Forest
-* Wooded Hills
+* Dark Forest
 ### [Jungles](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#jungles)
 * Jungle
-* Jungle Edge
-* Jungle Hills
-* Modified Jungle
-* Modified Jungle Edge
+* Sparse Jungle
+* Bamboo Jungle
+### [Cold](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#cold)
+* Snowy Plains
+* Snowy Taiga
+* Taiga
 
 # Plains
 ## Peppercorn Trees
-The Peppercorn Tree spawns rarely in the Plains biome the Peppercorn Leaves that spawn on the tree drop Peppercorns.
+The Peppercorn Tree spawns rarely in the Plains biome collection the Peppercorn Leaves that spawn on the tree drop Peppercorns.
 * Leaves
 
 ![Peppercorn Leaves](https://i.imgur.com/Lo1v5gQ.png)
@@ -34,8 +36,9 @@ The Peppercorn Tree spawns rarely in the Plains biome the Peppercorn Leaves that
 
 ![Peppercorn Sapling](https://i.imgur.com/J0ShssG.png)
 
+# Forests
 ## Lemon Trees
-The Lemon Tree spawns rarely in the Plains biome the Lemon Leaves that spawn on the tree drop Lemons.
+The Lemon Tree spawns rarely in the Forest biome collection the Lemon Leaves that spawn on the tree drop Lemons.
 * Leaves
 
 ![Lemon Trees](https://i.imgur.com/W7F2nV9.png)
@@ -45,7 +48,7 @@ The Lemon Tree spawns rarely in the Plains biome the Lemon Leaves that spawn on 
 ![Lemon Sapling](https://i.imgur.com/XPlEnbz.png)
 
 ## Lime Trees
-The Lime Tree spawns rarely in the Plains biome the Lime Leaves that spawn on the tree drop Limes.
+The Lime Tree spawns rarely in the Forest biome collection the Lime Leaves that spawn on the tree drop Limes.
 * Leaves
 
 ![Lime Leaves](https://i.imgur.com/KOB607g.png)
@@ -54,9 +57,40 @@ The Lime Tree spawns rarely in the Plains biome the Lime Leaves that spawn on th
 
 ![Lime Sapling](https://i.imgur.com/MfHF4Ol.png)
 
-# Forests
 ## Orange Trees
-## Apple Trees
+The Orange Tree spawns rarely in the Forest biome collection the Orange Leaves that spawn on the tree drop Oranges.
+* Leaves
+
+"Coming soon"
+* Sapling
+
+"Coming soon"
+
 # Jungles
 ## Banana Trees
+The Banana Tree spawns rarely in the Jungle biome collection the Banana Leaves that spawn on the tree drop Bananas.
+* Leaves
+
+"Coming soon"
+* Sapling
+
+"Coming soon"
+
 ## Mango Trees
+The Mango Tree spawns rarely in the Jungle biome collection the Mango Leaves that spawn on the tree drop Mangoes.
+* Leaves
+
+"Coming soon"
+* Sapling
+
+"Coming soon"
+
+# Cold
+## Apple Trees
+The Apple Tree spawns rarely in the Cold biome collection the Apple Leaves that spawn on the tree drop Apples.
+* Leaves
+
+"Coming soon"
+* Sapling
+
+"Coming soon"
