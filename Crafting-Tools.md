@@ -18,3 +18,6 @@ Used to mix ingredients together in certain recipes.
 Used to juice certain fruit and some vegetables in conjunction with the glass bottle.
 
 ![Juicer](https://i.imgur.com/bwd3jgq.png)
+
+## Cake Tin
+"Coming soon"
