@@ -7,6 +7,8 @@
 
 [Sauces](#sauces)
 
+[Cakes](#cakes)
+
 [Miscellaneous](#miscellaneous)
 ## Veggies
 * Battered Onions
@@ -74,6 +76,13 @@ This item is found by killing squid. The drops are affected by looting.
 * Aioli
 
 ![Aioli](https://i.imgur.com/2ff22og.png)
+## Cakes
+* Cake Tin
+
+"Coming soon"
+* Cake Mixes
+
+"Coming soon"
 ## Miscellaneous
 * Peppercorn
 
