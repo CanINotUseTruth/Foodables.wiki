@@ -28,3 +28,6 @@ The Drying Rack is a crafting block with no GUI. It is interacted with by right-
 * Mangrove
 
 "Recipe similar but with Mangrove planks."
+* Cherry
+
+"Recipe similar but with Cherry planks."
