@@ -1,4 +1,4 @@
-# Foodables Drying Rack System Guide
+# Drying Rack - Guide
 
 ## Overview
 
