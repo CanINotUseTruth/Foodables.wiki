@@ -1,98 +1,121 @@
-# World Generation
+# World Generation - Guide
 
-The mod currently adds 7 types of trees. All trees can be crafted with 3 of their fruits and a sapling of their respective biome (e.g. jungle or oak) or found in the biomes listed below in the overworld.
-# Navigation
-* [Peppercorn](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#peppercorn-trees)
-* [Lemon](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#lemon-trees)
-* [Lime](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#lime-trees)
-* [Orange](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#orange-trees)
-* [Apple](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#apple-trees)
-* [Banana](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#banana-trees)
-* [Mango](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#mango-trees)
+## Overview
 
-## Biome Collections
-### [Plains](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#plains)
-* Plains
-* Sunflower Plains
-### [Forests](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#forests)
-* Forest
-* Flower Forest
-* Dark Forest
-### [Jungles](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#jungles)
-* Jungle
-* Sparse Jungle
-* Bamboo Jungle
-### [Cold](https://github.com/CanINotUseTruth/Foodables/wiki/Trees/#cold)
-* Snowy Plains
-* Snowy Taiga
-* Taiga
+Foodables seamlessly integrates with Minecraft's world generation system, adding **7 fruit trees**, **2 berry bush types**, and **underground salt ore deposits** that spawn naturally across appropriate biomes. This comprehensive generation system provides sustainable food sources while maintaining vanilla-compatible world generation.
 
-# Plains
-## Peppercorn Trees
-The Peppercorn Tree spawns rarely in the Plains biome collection the Peppercorn Leaves that spawn on the tree drop Peppercorns.
-* Leaves
+---
 
-![Peppercorn Leaves](https://i.imgur.com/Lo1v5gQ.png)
-![Pepper Leaves](https://i.imgur.com/c4oCVrj.png)
-* Sapling
+## 🌳 Fruit Tree Generation
 
-![Peppercorn Sapling](https://i.imgur.com/J0ShssG.png)
+### Complete Tree Distribution Map
 
-# Forests
-## Lemon Trees
-The Lemon Tree spawns rarely in the Forest biome collection the Lemon Leaves that spawn on the tree drop Lemons.
-* Leaves
+| Tree Type | Biomes | Spawn Rate | Characteristics |
+|-----------|--------|------------|-----------------|
+| **🍎 Apple Trees** | Snowy Plains, Snowy Taiga, Taiga | 1 in 3 chunks (33%) | Cold climate adaptation |
+| **🍌 Banana Trees** | Jungle, Sparse Jungle, Bamboo Jungle | 1 in 3 chunks (33%) | Tropical jungle native |
+| **🍯 Mango Trees** | Jungle, Sparse Jungle, Bamboo Jungle | 1 in 3 chunks (33%) | Tropical companion to bananas |
+| **🍋 Lemon Trees** | Forest, Flower Forest, Dark Forest | 1 in 3 chunks (33%) | Temperate forest variety |
+| **🟢 Lime Trees** | Forest, Flower Forest, Dark Forest | 1 in 3 chunks (33%) | Citrus forest companion |
+| **🍊 Orange Trees** | Forest, Flower Forest, Dark Forest | 1 in 3 chunks (33%) | Primary citrus variety |
+| **🌶️ Peppercorn Trees** | Plains, Sunflower Plains | 1 in 10 chunks (10%) | **Rarer specialty spice tree** |
 
-![Lemon Trees](https://i.imgur.com/W7F2nV9.png)
-![Citrus Leaves](https://i.imgur.com/nVlHvrL.png)
-* Sapling
+### Fruit Harvesting Mechanics
 
-![Lemon Sapling](https://i.imgur.com/XPlEnbz.png)
+**Leaf Block Interaction:**
+- **Breaking by Hand/Tool**: Chance for fruit drops (10-20% base chance)
+- **Shears/Silk Touch**: Drops leaf blocks for replanting
+- **Fortune Enchantment**: Increases fruit drop rates significantly
 
-## Lime Trees
-The Lime Tree spawns rarely in the Forest biome collection the Lime Leaves that spawn on the tree drop Limes.
-* Leaves
+**Fortune Enchantment Effects:**
 
-![Lime Leaves](https://i.imgur.com/KOB607g.png)
-![Citrus Leaves](https://i.imgur.com/nVlHvrL.png)
-* Sapling
+| Fortune Level | Fruit Drop Rate | Sapling Drop Rate |
+|---------------|-----------------|-------------------|
+| **None** | 10% | 5% |
+| **Fortune I** | 11.5% | 6.25% |
+| **Fortune II** | 16.5% | 8.33% |
+| **Fortune III** | 20% | 10% |
 
-![Lime Sapling](https://i.imgur.com/MfHF4Ol.png)
+**Tips:**
+- Use Fortune III tools for maximum fruit yield
+- Collect saplings to establish personal tree farms
 
-## Orange Trees
-The Orange Tree spawns rarely in the Forest biome collection the Orange Leaves that spawn on the tree drop Oranges.
-* Leaves
+---
 
-"Coming soon"
-* Sapling
+## 🫐 Berry Bush Generation
 
-"Coming soon"
+### Berry Bush Types & Distribution
 
-# Jungles
-## Banana Trees
-The Banana Tree spawns rarely in the Jungle biome collection the Banana Leaves that spawn on the tree drop Bananas.
-* Leaves
+| Berry Type | Biomes | Spawn Rate | Cluster Size |
+|------------|--------|------------|--------------|
+| **🫐 Blueberry Bushes** | Dark Forest, Birch Forest, Old Growth Birch Forest | 1 in 32 chunks (3.125%) | 7×3 area clusters |
+| **⚫ Blackberry Bushes** | Dark Forest, Old Growth Spruce Taiga | 1 in 32 chunks (3.125%) | 7×3 area clusters |
 
-"Coming soon"
-* Sapling
+### Berry Bush Mechanics
 
-"Coming soon"
+**Harvesting System:**
+- **Right-click mature bushes** to harvest berries
+- **Regrowth**: Bushes regrow berries over time naturally
+- **Bone Meal**: Accelerates berry bush growth stages
 
-## Mango Trees
-The Mango Tree spawns rarely in the Jungle biome collection the Mango Leaves that spawn on the tree drop Mangoes.
-* Leaves
+---
 
-"Coming soon"
-* Sapling
+## ⛏️ Salt Ore Generation
 
-"Coming soon"
+### Underground Salt Deposits
 
-# Cold
-## Apple Trees
-The Apple Tree spawns rarely in the Cold biome collection the Apple Leaves that spawn on the tree drop Apples.
-* Leaves
+**Generation Specifications:**
+- **Y-Level Range**: 0-320 (entire underground range)
+- **Vein Size**: Up to 9 blocks per vein
+- **Spawn Rate**: 50 generation attempts per chunk
+- **Distribution**: Uniform across all Y-levels
+- **Target Blocks**: Replaces all stone-type blocks
 
-"Coming soon"
-* Sapling
+**Mining Information:**
+| Mining Method | Drops | Notes |
+|---------------|-------|-------|
+| **Normal Pickaxe** | 2-4 salt per block | Standard ore drops |
+| **Fortune Pickaxe** | Up to 6-8 salt per block | Significantly increased yield |
+| **Silk Touch** | Salt ore block | For decorative/storage purposes |
 
-"Coming soon"
+**Strategic Mining Locations:**
+- **Strip Mining**: Y-level 0-64 for consistent ore exposure
+- **Cave Systems**: Natural cave exploration for exposed veins
+- **Mountain Biomes**: Higher Y-level mining in elevated terrain
+- **Branch Mining**: Efficient grid patterns for maximum ore discovery
+
+### Salt Usage Applications
+- **Food Preservation**: Primary ingredient for meat salting
+- **Drying Rack Recipes**: Essential for jerky production
+- **Seasoning**: Craft ground salt for flavor enhancement
+
+---
+
+## ⚙️ Configuration & Player Control
+
+### World Generation Settings
+
+Access configuration through **Mod Menu → Foodables Config**:
+
+| Setting | Default | Effect |
+|---------|---------|--------|
+| **Tree Generation** | ✅ Enabled | Controls all fruit tree spawning |
+| **Berry Bush Generation** | ✅ Enabled | Controls berry bush patch spawning |
+| **Ore Generation** | ✅ Enabled | Controls salt ore deposit spawning |
+
+### Configuration Notes
+- **Chunk Effect**: Changes only affect **newly generated chunks**
+- **World Reload**: Settings require world restart to take effect
+- **Existing Chunks**: Previously generated areas remain unchanged
+- **Selective Disable**: Each generation type can be toggled independently
+
+### Modpack Considerations
+**Performance Optimization:**
+- Disable unused generation types in heavily modded packs
+- Reduce world generation load by disabling specific features
+- Balance resource availability with modpack progression
+
+**Custom Balance:**
+- Disable natural generation for custom progression systems
+- Use datapack overrides for modified spawn rates
+- Adjust generation for specific modpack themes or difficulty
